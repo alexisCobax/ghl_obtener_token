@@ -1,0 +1,15 @@
+{
+    "baseUrl": "https://marketplace.gohighlevel.com",
+    "clientId": "66b254c728936a9872216f45-lzinz6ka",
+    "clientSecret": "22ab95ee-9106-44b5-9a45-67d4fe05914a",
+    "sos": "b8e0d581-6781-4e37-ba0e-278f8ea1cd6d",
+    "code": "",
+    "access_token": "",
+    "refreshToken": "",
+    "userType": "",
+    "companyId": "",
+    "locationId": "",
+    "scope": "",
+    "expires_in": 86399,
+    "userId": ""
+}
